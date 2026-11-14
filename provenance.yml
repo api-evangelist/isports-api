@@ -5,6 +5,12 @@ artifacts:
   authentication/isports-api-authentication.yml:
     method: searched
     evidence: declared in the artifact
+  certification/observations-2026-11-11.jsonl:
+    method: unknown
+    evidence: no authorship recorded
+  certification/status.yml:
+    method: unknown
+    evidence: no authorship recorded
   changelog/isports-api-changelog.yml:
     method: searched
     evidence: declared in the artifact
@@ -109,6 +115,9 @@ artifacts:
     evidence: declared in the artifact
   data-model/isports-api-data-model.yml:
     method: derived
+    evidence: declared in the artifact
+  eligibility/isports-api-eligibility.yml:
+    method: harvested
     evidence: declared in the artifact
   errors/isports-api-problem-types.yml:
     method: derived
@@ -461,10 +470,13 @@ artifacts:
   heartbeat/2026-11-06.yml:
     method: unknown
     evidence: no authorship recorded
+  heartbeat/2026-11-13.yml:
+    method: unknown
+    evidence: no authorship recorded
   kin/checks-2026-10-23T222754.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
-  kin/checks-2026-11-02T082323.yml:
+  kin/checks-2026-11-06T143934.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
   kin/score-2026-09-23T000603.yml:
@@ -530,6 +542,9 @@ artifacts:
   kin/score-2026-11-02T082323.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
+  kin/score-2026-11-06T143934.yml:
+    method: generated
+    evidence: Kin Score snapshot written by score.rb
   lifecycle/isports-api-lifecycle.yml:
     method: searched
     evidence: declared in the artifact
@@ -581,6 +596,36 @@ artifacts:
   openapi/isports-api-football-stats-api-openapi.yml:
     method: unknown
     evidence: no authorship recorded
+  overlays/isports-api-basketball-common-api-api-certification-overlay.yaml:
+    method: derived
+    evidence: declared in the artifact
+  overlays/isports-api-basketball-live-animation-api-certification-overlay.yaml:
+    method: derived
+    evidence: declared in the artifact
+  overlays/isports-api-basketball-live-data-api-certification-overlay.yaml:
+    method: derived
+    evidence: declared in the artifact
+  overlays/isports-api-basketball-odds-api-certification-overlay.yaml:
+    method: derived
+    evidence: declared in the artifact
+  overlays/isports-api-basketball-profile-api-certification-overlay.yaml:
+    method: derived
+    evidence: declared in the artifact
+  overlays/isports-api-basketball-stats-api-certification-overlay.yaml:
+    method: derived
+    evidence: declared in the artifact
+  overlays/isports-api-football-common-api-api-certification-overlay.yaml:
+    method: derived
+    evidence: declared in the artifact
+  overlays/isports-api-football-european-odds-200-agencies-api-certification-overlay.yaml:
+    method: derived
+    evidence: declared in the artifact
+  overlays/isports-api-football-live-animation-api-certification-overlay.yaml:
+    method: derived
+    evidence: declared in the artifact
+  overlays/isports-api-football-live-data-api-certification-overlay.yaml:
+    method: derived
+    evidence: declared in the artifact
   overlays/isports-api-openapi-overlay.yaml:
     method: derived
     evidence: an API Evangelist overlay (title) over the provider's contract
@@ -596,6 +641,9 @@ artifacts:
   plans/isports-api-price-estimates.yml:
     method: unknown
     evidence: no authorship recorded
+  privacy/isports-api-privacy-policy.yml:
+    method: harvested
+    evidence: declared in the artifact
   rate-limits/isports-api-rate-limits.yml:
     method: searched
     evidence: declared in the artifact
@@ -625,6 +673,9 @@ artifacts:
     evidence: declared in the artifact
   sla/isports-api-sla.yml:
     method: generated
+    evidence: declared in the artifact
+  terms/isports-api-terms-of-service.yml:
+    method: harvested
     evidence: declared in the artifact
   well-known/isports-api-well-known.yml:
     method: unknown
